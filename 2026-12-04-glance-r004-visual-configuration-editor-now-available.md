@@ -47,13 +47,13 @@ This is a starting point, not the finished product. I expect the editor to conti
 
 ## Getting started
 
-- [[Configuration documentation](https://github.com/samcro1967/glance/blob/main/docs/configuration.md)](https://github.com/samcro1967/glance/blob/main/docs/configuration.md)
-- [[Fork documentation](https://github.com/samcro1967/glance/blob/main/docs/fork.md)](https://github.com/samcro1967/glance/blob/main/docs/fork.md)
-- [[Release notes](https://github.com/samcro1967/glance/releases)](https://github.com/samcro1967/glance/releases)
-- [[Report an issue or suggest an improvement](https://github.com/samcro1967/glance/issues)](https://github.com/samcro1967/glance/issues)
+- [Configuration documentation](https://github.com/samcro1967/glance/blob/main/docs/configuration.md)
+- [Fork documentation](https://github.com/samcro1967/glance/blob/main/docs/fork.md)
+- [Release notes](https://github.com/samcro1967/glance/releases)
+- [Report an issue or suggest an improvement](https://github.com/samcro1967/glance/issues)
 
 Thanks to everyone who uses this fork, provides feedback and contributes ideas. I hope you find the new configuration editor useful!
 
 ---
 
-[[View all announcements](https://github.com/samcro1967/glance/wiki/2026-12-04-glance-r004-visual-configuration-editor-now-available/Announcements)](Announcements)
+[View all announcements](Announcements)
