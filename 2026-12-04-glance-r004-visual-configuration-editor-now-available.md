@@ -32,7 +32,7 @@ The editor is also optional and requires explicit configuration and authorizatio
 
 ## Feedback is welcome
 
-If you encounter a bug, something doesn't behave as expected, or you find a workflow that could be improved, please [[open an issue on GitHub](https://github.com/samcro1967/glance/issues)](https://github.com/samcro1967/glance/issues).
+If you encounter a bug, something doesn't behave as expected, or you find a workflow that could be improved, please [open an issue on GitHub](https://github.com/samcro1967/glance/issues).
 
 When reporting a problem, it would be helpful to include:
 
