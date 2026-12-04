@@ -1,8 +1,8 @@
 # Glance r004 - Visual Configuration Editor Now Available
 
-I'm excited to finally share something I've been working on for a while: a visual configuration inspector and editor for Glance.
+I'm finally ready to share something I've been working on for a while: a visual configuration inspector and editor for Glance.
 
-One of the things I've always liked about Glance is the flexibility of its YAML configuration. However, as dashboards grow and configurations become more complex, managing everything manually can become a little cumbersome. My goal was to make that experience easier without taking away the flexibility that makes Glance so useful.
+One of the things I've like about Glance is the flexibility of its YAML configuration. However, as dashboards grow and configurations become more complex, managing everything manually in text files without visualization can become a little cumbersome. My goal was to make that experience easier without taking away the flexibility that makes Glance so useful.
 
 ## What can you do with it?
 
@@ -22,7 +22,7 @@ Your YAML configuration remains the source of truth. There is no requirement to 
 
 ## A few things to keep in mind
 
-This is my first public release of the visual configuration editor. A considerable amount of time has gone into development, testing and refining the interface, but everyone's Glance configuration is different. I fully expect there will be bugs, edge cases and opportunities for improvement that I haven't encountered in my own testing.
+This is the first public release of the visual configuration editor. A considerable amount of time has gone into development, testing and refining the interface, but everyone's Glance configuration is different. I fully expect there will be bugs, edge cases and opportunities for improvement that I haven't encountered in my own testing.
 
 I recommend backing up your configuration before experimenting with the editor, especially if you have a large or complex setup.
 
